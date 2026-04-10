@@ -1,0 +1,27 @@
+import type { ComponentPropsWithoutRef, ElementType, ReactNode } from "react";
+
+type ContainerProps<T extends ElementType = "div"> = {
+  as?: T;
+  children: ReactNode;
+  className?: string;
+} & Omit<ComponentPropsWithoutRef<T>, "as" | "children" | "className">;
+
+const Container = <T extends ElementType = "div">({
+  as,
+  children,
+  className = "",
+  ...props
+}: ContainerProps<T>) => {
+  const Component = as ?? "div";
+
+  return (
+    <Component
+      className={`mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-10 ${className}`.trim()}
+      {...props}
+    >
+      {children}
+    </Component>
+  );
+};
+
+export default Container;
