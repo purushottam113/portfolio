@@ -10,7 +10,7 @@ const Info = () => {
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-16">
           <Reveal>
             <SectionHeading
-              description="A frontend engineer profile shaped by product work, maintainable architecture, and attention to UI detail."
+              description="A developer profile shaped by production React work, maintainable architecture, and growing full-stack capability."
               eyebrow="About"
               title={aboutContent.title}
             />
@@ -30,7 +30,7 @@ const Info = () => {
                     Snapshot
                   </p>
                   <h3 className="mt-3 text-2xl font-semibold tracking-[-0.03em] text-white">
-                    Product-minded React developer
+                    React developer with full-stack flexibility
                   </h3>
                 </div>
 

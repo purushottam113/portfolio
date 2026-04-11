@@ -117,7 +117,8 @@ const HeroShowcase = ({
                   Location
                 </p>
                 <p className="mt-3 text-sm leading-7 text-slate-300">
-                  Based in {location}, open to remote, hybrid, and onsite React opportunities.
+                  Based in {location}, open to remote, hybrid, and onsite React,
+                  Full Stack, and MERN opportunities.
                 </p>
               </div>
             </div>

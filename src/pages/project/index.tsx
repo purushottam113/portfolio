@@ -12,7 +12,7 @@ const Projects = () => {
           <SectionHeading
             description="Selected work that reflects product thinking, full-stack understanding, and the kind of UI patterns used in modern business applications."
             eyebrow="Projects"
-            title="Projects that show frontend depth, not just polished screenshots"
+            title="Projects that show React depth and full-stack capability"
           />
         </Reveal>
 

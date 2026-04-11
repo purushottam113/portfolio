@@ -7,7 +7,7 @@ const Contact = () => {
     <section className="py-20 sm:py-24" id="contact">
       <Reveal>
         <SectionHeading
-          description="If you are hiring for React, frontend, or dashboard-heavy product work, I am open to discussing the role and sharing more detail about my experience."
+          description="If you are hiring for a React Developer, Full Stack Developer, or MERN Stack role, I am open to discussing the opportunity and sharing more about my experience."
           eyebrow="Contact"
           title="Get in touch"
         />
@@ -18,9 +18,10 @@ const Contact = () => {
           <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
             <div className="space-y-4">
               <p className="text-sm leading-7 text-slate-400">
-                I&apos;m especially interested in frontend roles where clean
-                architecture, product quality, and maintainable React code are
-                valued.
+                I&apos;m especially interested in roles where I can contribute
+                strong React development skills while also supporting full-stack
+                product work, API integration, and maintainable application
+                architecture.
               </p>
 
               <div className="space-y-3 text-sm text-slate-300">
@@ -36,8 +37,8 @@ const Contact = () => {
                   key={link.label}
                   className={
                     link.primary
-                      ? "inline-flex min-h-12 items-center justify-center rounded-md bg-[#f2b84b] px-5 text-sm font-semibold text-[#17120a] transition hover:-translate-y-0.5 hover:bg-[#f6c86b]"
-                      : "inline-flex min-h-12 items-center justify-center rounded-md border border-white/8 bg-white/[0.03] px-5 text-sm font-medium text-slate-200 transition hover:border-white/15 hover:bg-white/[0.05]"
+                      ? "inline-flex h-12 items-center justify-center rounded-md bg-[#f2b84b] px-5 text-sm font-semibold text-[#17120a] transition hover:-translate-y-0.5 hover:bg-[#f6c86b]"
+                      : "inline-flex h-12 items-center justify-center rounded-md border border-white/8 bg-white/[0.03] px-5 text-sm font-medium text-slate-200 transition hover:border-white/15 hover:bg-white/[0.05]"
                   }
                   href={link.href}
                 >

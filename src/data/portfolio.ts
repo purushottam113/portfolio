@@ -45,32 +45,33 @@ export interface ExperienceEntry {
 export const heroContent = {
   name: "Purushottam Tulse",
   location: "Pune, India",
-  availability: "Currently shipping ERP and dashboard features",
+  availability: "Open to React, Full Stack, and MERN roles",
   title: "React Developer",
-  headline: "I build React frontends that feel fast, stable, and ready for production.",
+  headline: "React developer open to frontend, full-stack, and MERN opportunities.",
   summary:
-    "React Developer focused on admin dashboards, enterprise UI architecture, and API-driven product experiences. I work with React.js, TypeScript, TanStack Query, Zustand, and Tailwind CSS to ship maintainable interfaces that help teams move faster.",
+    "React Developer with hands-on experience building production-ready web applications and a strong interest in React Developer, Full Stack Developer, and MERN Stack roles. I work with JavaScript, TypeScript, React.js, TanStack Query, Zustand, Redux Toolkit, Node.js, Express.js, MongoDB, and PostgreSQL to build maintainable products.",
   recruiterNote:
-    "Best fit for teams hiring frontend engineers who can own complex business screens, collaborate with backend and QA teams, and keep UI quality high under real product pressure.",
+    "Best fit for teams hiring React developers who can deliver polished frontend experiences and also contribute across APIs, databases, and full-stack product workflows when needed.",
   stack: [
-    "React.js",
+    "JavaScript",
     "TypeScript",
+    "React.js",
     "TanStack Query",
-    "Zustand",
-    "Tailwind CSS",
     "Node.js",
+    "Express.js",
+    "MongoDB",
   ],
   actions: [
     {
       href: "#experience",
       label: "View Experience",
-      note: "See current production work, delivery scope, and frontend focus.",
+      note: "See current production work, delivery scope, and full-stack-ready skill set.",
       variant: "primary",
     },
     {
-      href: "mailto:purushottamtulse@gmail.com?subject=React%20Developer%20Opportunity",
+      href: "mailto:purushottamtulse@gmail.com?subject=React%20Developer%20%7C%20Full%20Stack%20%7C%20MERN%20Opportunity",
       label: "Email Me",
-      note: "Open a direct conversation for interviews, freelance work, or frontend roles.",
+      note: "Open a direct conversation for React, Full Stack, or MERN opportunities.",
       variant: "secondary",
       external: true,
     },
@@ -78,15 +79,15 @@ export const heroContent = {
   proofPoints: [
     {
       label: "Current focus",
-      value: "ERP modules and internal admin dashboards",
+      value: "React applications, ERP modules, and API-driven dashboards",
     },
     {
-      label: "Preferred stack",
-      value: "React, TypeScript, TanStack Query, Zustand",
+      label: "Open to",
+      value: "React Developer, Full Stack Developer, and MERN Stack roles",
     },
     {
-      label: "Working style",
-      value: "Clean code, reusable UI, performance-aware delivery",
+      label: "Core strengths",
+      value: "Reusable UI, API integration, clean code, and product-focused delivery",
     },
   ] satisfies HeroProofPoint[],
   codeBlock: [
@@ -97,14 +98,15 @@ export const heroContent = {
     { indent: 1, key: "basedIn", value: '"Pune, India",' },
     { indent: 1, key: "ships", trailing: ": [" },
     { indent: 2, value: '"ERP + dashboard interfaces",' },
+    { indent: 2, value: '"REST API integrations",' },
     { indent: 2, value: '"reusable component systems",' },
-    { indent: 2, value: '"reliable API-driven UI",' },
+    { indent: 2, value: '"full-stack product features",' },
     { indent: 1, trailing: "]," },
     { indent: 1, key: "stack", trailing: ": [" },
-    { indent: 2, value: '"React.js", "TypeScript", "TanStack Query",' },
-    { indent: 2, value: '"Zustand", "Tailwind CSS",' },
+    { indent: 2, value: '"JavaScript", "TypeScript", "React.js",' },
+    { indent: 2, value: '"Node.js", "Express.js", "MongoDB",' },
     { indent: 1, trailing: "]," },
-    { indent: 1, key: "openTo", value: '"Frontend and React roles",' },
+    { indent: 1, key: "openTo", value: '"React, Full Stack, and MERN Stack roles",' },
     { trailing: "};" },
   ] satisfies HeroCodeLine[],
   currentRole: {
@@ -112,7 +114,7 @@ export const heroContent = {
     role: "React Developer",
     duration: "July 2025 - Present",
     summary:
-      "Building enterprise ERP modules and internal admin dashboards with React.js, TypeScript, TanStack Query, Zustand, Axios, and responsive Tailwind UI.",
+      "Building enterprise ERP modules and internal admin dashboards with React.js, TypeScript, TanStack Query, Zustand, Axios, and responsive Tailwind UI while growing deeper full-stack experience through API-centric product work.",
   },
   contact: {
     email: "purushottamtulse@gmail.com",
@@ -123,13 +125,13 @@ export const heroContent = {
 export const aboutContent = {
   title: "About",
   paragraphs: [
-    "I build frontend systems for products where clarity and reliability matter. My work is centered around dashboard interfaces, server-state handling, reusable component architecture, and maintainable UI patterns that hold up in production.",
-    "I enjoy translating dense business workflows into screens that feel simple to use. That means thinking carefully about state, loading flows, edge cases, layout consistency, and the little details recruiters and teams notice when they review frontend work.",
+    "I build web applications where clarity, reliability, and maintainability matter. My work is centered around React interfaces, server-state handling, reusable component architecture, and the API-driven product patterns that hold up in production.",
+    "My current role is React Developer, and I am open to React Developer, Full Stack Developer, and MERN Stack opportunities. I enjoy translating business workflows into clean user experiences while staying comfortable with backend APIs, databases, and end-to-end product thinking.",
   ],
   highlights: [
     {
       label: "Professional summary",
-      value: "Enterprise-focused React developer with strong dashboard and API integration experience.",
+      value: "React developer with strong frontend depth and hands-on experience with Node.js, Express.js, MongoDB, and PostgreSQL.",
     },
     {
       label: "Current role",
@@ -144,30 +146,42 @@ export const aboutContent = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Frontend Systems",
-    description: "Interfaces built for dashboard workflows, scalable state, and maintainable components.",
+    title: "Languages",
+    description: "Core programming languages used across frontend, backend, and problem-solving work.",
+    icon: "<>",
+    items: ["JavaScript (ES6+)", "TypeScript", "Python"],
+  },
+  {
+    title: "Frontend",
+    description: "Modern React ecosystem tools for scalable UI, state management, and responsive interfaces.",
     icon: "[]",
-    items: ["React.js", "TypeScript", "Tailwind CSS", "HTML5", "CSS3"],
+    items: ["React.js", "TanStack Query", "Zustand", "Redux Toolkit", "HTML5", "CSS3", "Tailwind CSS"],
   },
   {
-    title: "Data and State",
-    description: "API-heavy UI with reliable caching, shared state, and predictable screen behavior.",
-    icon: "{}",
-    items: ["TanStack Query", "Zustand", "Redux Toolkit", "REST APIs", "Axios"],
-  },
-  {
-    title: "Tooling and Delivery",
-    description: "Frontend work shipped with collaboration, debugging, version control, and backend understanding.",
+    title: "Backend",
+    description: "Backend fundamentals for building APIs and supporting full-stack product development.",
     icon: "</>",
-    items: ["Node.js", "Express.js", "MongoDB", "PostgreSQL", "Git"],
+    items: ["Node.js", "Express.js", "REST APIs"],
+  },
+  {
+    title: "Databases",
+    description: "Database technologies used for schema design, persistence, and data-driven applications.",
+    icon: "()",
+    items: ["MongoDB", "PostgreSQL"],
+  },
+  {
+    title: "Tools",
+    description: "Day-to-day tools used for collaboration, testing APIs, and development workflow.",
+    icon: "{}",
+    items: ["Git", "Postman", "Visual Studio Code"],
   },
 ];
 
 export const skillTraits = [
-  "Reusable components over one-off screens",
-  "Predictable loading and error states",
-  "Responsive layout for real product usage",
-  "Performance-minded rendering and clean code",
+  "Strong React fundamentals with production-focused UI delivery",
+  "Clean API integration and reliable server-state handling",
+  "Frontend-first mindset with full-stack adaptability",
+  "Reusable components, responsive layouts, and maintainable code",
 ];
 
 export const projects: ProjectEntry[] = [

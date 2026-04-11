@@ -8,7 +8,7 @@ const Timeline = () => {
     <section className="py-20 sm:py-24" id="experience">
       <Reveal>
         <SectionHeading
-          description="Experience centered on production React delivery, business workflows, and the kind of frontend responsibility teams expect from a dependable product engineer."
+          description="Experience centered on production React delivery, business workflows, and the kind of engineering ownership teams value in React, Full Stack, and MERN roles."
           eyebrow="Experience"
           title="Hands-on product work with enterprise UI focus"
         />

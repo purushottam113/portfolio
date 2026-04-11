@@ -10,7 +10,7 @@ const Skills = () => {
       <Container>
         <Reveal>
           <SectionHeading
-            description="A focused toolkit for building frontend systems, handling server state, and shipping production-ready UI."
+            description="A technical toolkit spanning modern React frontend work, backend APIs, databases, and the tools used to ship production-ready applications."
             eyebrow="Skills"
             title="Technical stack with a product delivery mindset"
           />
